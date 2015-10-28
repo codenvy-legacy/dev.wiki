@@ -56,7 +56,7 @@ to use in source file content:
 2. Any line separator sequence _(0x10 0x13, 0x10, 0x13)_
 
 ##### Tab character is not used
-Tab character is not used for indentation, spaces are used instead. See [indentation]() section.
+Tab character is not used for indentation, spaces are used instead. See [indentation](https://github.com/codenvy/codenvy-dev-resources/wiki/Formatting#indentation) section.
 
 #### Non-whitespace characters
 
