@@ -20,7 +20,7 @@
     * [Blank lines](https://github.com/codenvy/codenvy-dev-resources/wiki/Formatting#blank-lines)
       * [Single blank line](https://github.com/codenvy/codenvy-dev-resources/wiki/Formatting#single-blank-line)
       * [Multiple blank lines](https://github.com/codenvy/codenvy-dev-resources/wiki/Formatting#multiple-blank-lines)
-    * [Link address](https://github.com/codenvy/codenvy-dev-resources/wiki/Formatting#line-wrapping)
+    * [Line wrapping](https://github.com/codenvy/codenvy-dev-resources/wiki/Formatting#line-wrapping)
     * [Spaces](https://github.com/codenvy/codenvy-dev-resources/wiki/Formatting#spaces)
     * [Alignment](https://github.com/codenvy/codenvy-dev-resources/wiki/Formatting#alignment)
       * [Align when multi-line](https://github.com/codenvy/codenvy-dev-resources/wiki/Formatting#align-when-multi-line)
