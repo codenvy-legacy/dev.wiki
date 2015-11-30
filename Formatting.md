@@ -96,7 +96,7 @@ Multiple blank lines are not required.
 Almost always you have several ways to wrap the code, there is no any algorithm
 which will tell you what exactly to do, but still you must follow some basic rules:
 
-* Constructor or method name is always attached to the _left open parenthesis_<code>(</code>
+##### Constructor or method name is always attached to the _left open parenthesis_<code>(</code>
 
 ```java
 // Good
@@ -124,7 +124,7 @@ public static void doSomething
 ```
 
 
-* Comma <code>,</code> is always attached to the related statement
+##### Comma <code>,</code> is always attached to the related statement
 
 ```java
 // Good
@@ -151,7 +151,7 @@ void doSomeStuff() throws Exception1
 }
 ```
 
-* For _dot_ `.` separator break always comes before the symbol:
+##### For _dot_ `.` separator break always comes before the symbol:
 
 ```java
 // Good
@@ -168,7 +168,7 @@ workspaces.stream().
 ```
 
 
-* For _assignment_ operator the break comes after the symbol
+##### For _assignment_ operator the break comes after the symbol
 
 ```java
 Element project =
@@ -177,7 +177,7 @@ Element project =
                                 createElement("groupId", "com.codenvy")));
 ```
 
-* For any other operator the break comes before the symbol
+##### For any other operator the break comes before the symbol
 
 ```java
 return Objects.equals(owner, other.owner)
